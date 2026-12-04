@@ -1,0 +1,2 @@
+Catatan belajar Git hari ke-1.
+Hari ini belajar init, add, commit, dan diff.
