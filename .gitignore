@@ -1,0 +1,6 @@
+# File rahasia environment
+.env
+*.env
+
+# Folder log
+logs/
